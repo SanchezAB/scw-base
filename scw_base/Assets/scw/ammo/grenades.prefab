@@ -1,0 +1,57 @@
+{
+  "RootObject": {
+    "__guid": "9bea90cc-d61a-4138-8e23-d29b5bfe3c16",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "grenades",
+    "Enabled": true,
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "NetworkMode": 2,
+    "Components": [
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "df0d03fa-ffc5-4088-b334-5ceab97703db",
+        "__enabled": true,
+        "MassOverride": 5
+      },
+      {
+        "__type": "CwAmmoBox",
+        "__guid": "226204bb-4cbb-4531-b0fa-22f9df594626",
+        "__enabled": true,
+        "Magazines": 10,
+        "AmmoType": "grenade"
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "928a3e3b-cf1e-41d0-be8c-02b78a717ac6",
+        "__version": 2,
+        "Flags": 0,
+        "Name": "mesh",
+        "Enabled": true,
+        "Position": "0,0,0",
+        "Rotation": "0,0,0,1",
+        "Scale": "1.5,1.5,1.5",
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "b2102938-3a87-4470-8941-9aee27297398",
+            "__enabled": true,
+            "Model": "models/case/case.vmdl"
+          },
+          {
+            "__type": "Sandbox.ModelCollider",
+            "__guid": "298e7261-7eb8-4376-b74e-edc11a9895b3",
+            "__enabled": true,
+            "Model": "models/case/case.vmdl"
+          }
+        ],
+        "Children": []
+      }
+    ]
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false
+}

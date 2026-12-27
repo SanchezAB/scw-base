@@ -1,0 +1,26 @@
+{
+  "Title": "SCW Base",
+  "Type": "addon",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "scw_base",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": "scripts/**/*.csx\nscripts/**/*.scss\nscw/ui/*.png\nscw/materials/*.png",
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "ParentPackage": "facepunch.sandbox",
+    "ProjectTemplate": {
+      "Icon": "toys",
+      "Order": 2000,
+      "Description": "Customizable weapon base for Sandbox. Has no weapons of its own."
+    }
+  }
+}

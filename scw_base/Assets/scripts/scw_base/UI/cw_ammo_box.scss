@@ -1,0 +1,34 @@
+CwAmmoBoxHud {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none;
+    font-family: Roboto;
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+
+    .hidden { display: none; }
+
+    // Same look as the ammo tag in cw_hud.scss, standing on the point it is placed at
+    .cw-box-tag {
+        position: absolute;
+        flex-direction: column;
+        align-items: flex-start;
+        min-width: 240px;
+        padding: 10px 14px;
+        row-gap: 3px;
+        background-color: rgba(12, 11, 10, 0.86);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        transform: translate( -50%, -100% );
+    }
+
+    .cw-box-kicker { font-size: 11px; letter-spacing: 2px; color: rgba(255, 255, 255, 0.65); }
+    .cw-box-title { font-size: 22px; white-space: nowrap; }
+    .cw-box-divider { align-self: stretch; height: 2px; margin: 3px 0; background-color: rgba(255, 255, 255, 0.88); }
+    .cw-box-count { font-size: 16px; white-space: nowrap; }
+    .cw-box-message { font-size: 13px; letter-spacing: 1px; white-space: nowrap; }
+    .cw-box-message.bad { color: #f87171; }
+}

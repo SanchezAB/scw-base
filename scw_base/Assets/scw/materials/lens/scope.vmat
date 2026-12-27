@@ -1,0 +1,4 @@
+Layer0
+{
+	shader "scw/materials/lens/cw_scope_lens.shader"
+}

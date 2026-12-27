@@ -1,0 +1,12 @@
+{
+  "Title": "SCW Example",
+  "HideInSidebar": true,
+  "Items": [
+    {
+      "Kind": "Item",
+      "Prefab": "weapons/example_pistol.prefab"
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

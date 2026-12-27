@@ -1,0 +1,14 @@
+# Made by the s&box editor, some of it with paths of your own computer
+.sbox/
+.vscode/
+.vs/
+*.slnx
+*.sln
+*.csproj
+obj/
+bin/
+
+# Compiled files. The editor makes them from the sources
+*_c
+# except these models, which have no sources
+!scw_base/Assets/models/**

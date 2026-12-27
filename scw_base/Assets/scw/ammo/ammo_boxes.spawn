@@ -1,0 +1,92 @@
+{
+  "Title": "SCW Ammunition",
+  "HideInSidebar": true,
+  "Items": [
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/large.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/grenades.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/large_infinite.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/medium.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_5_45x39.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_5_56x45.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_7_62x39.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_7_62x51.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_7_62x54r.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_338.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_9x39.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_9x19.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_9x18.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_9x17.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_4_6x30.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_5_7x28.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_44.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_45acp.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_50ae.prefab"
+    },
+    {
+      "Kind": "Item",
+      "Prefab": "scw/ammo/small_12g.prefab"
+    }
+  ],
+  "__references": [],
+  "__version": 0
+}

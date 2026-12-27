@@ -1,0 +1,57 @@
+{
+  "RootObject": {
+    "__guid": "0ca1340e-717d-6af2-6012-0fd623ac197e",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "large",
+    "Enabled": true,
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "NetworkMode": 2,
+    "Components": [
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "ff688bcb-00d4-8bff-4609-a61c86ab3d47",
+        "__enabled": true,
+        "MassOverride": 15
+      },
+      {
+        "__type": "CwAmmoBox",
+        "__guid": "e4ee86fb-7047-1b91-a753-cad3d2473a7c",
+        "__enabled": true,
+        "Magazines": 100,
+        "AmmoType": ""
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "1f406f82-a318-69c0-b643-803aea7c5fbb",
+        "__version": 2,
+        "Flags": 0,
+        "Name": "mesh",
+        "Enabled": true,
+        "Position": "0,0,0",
+        "Rotation": "0,0,0,1",
+        "Scale": "1,1,1",
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "fdad789a-52eb-fa4a-08f5-b08787381734",
+            "__enabled": true,
+            "Model": "models/military/ammo/opened_ammo_crate/opened_ammo_crate.vmdl"
+          },
+          {
+            "__type": "Sandbox.ModelCollider",
+            "__guid": "094202aa-33aa-4a77-1e5c-9dfc21701c97",
+            "__enabled": true,
+            "Model": "models/military/ammo/opened_ammo_crate/opened_ammo_crate.vmdl"
+          }
+        ],
+        "Children": []
+      }
+    ]
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false
+}

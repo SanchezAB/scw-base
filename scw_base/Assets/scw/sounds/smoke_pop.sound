@@ -1,0 +1,63 @@
+{
+  "UI": false,
+  "Volume": "1.00,1.00,0",
+  "Pitch": "0.97,1.03,1",
+  "Decibels": 85,
+  "SelectionMode": "Random",
+  "Sounds": [
+    "scw/sounds/smoke_pop.wav"
+  ],
+  "Distance": 5906,
+  "Falloff": [
+    {
+      "x": 0,
+      "y": 1,
+      "in": 0,
+      "out": -5.064,
+      "mode": "Mirrored"
+    },
+    {
+      "x": 0.125,
+      "y": 0.45,
+      "in": 3.3,
+      "out": -3.3,
+      "mode": "Mirrored"
+    },
+    {
+      "x": 0.2,
+      "y": 0.25,
+      "in": 1.5,
+      "out": -1.5,
+      "mode": "Mirrored"
+    },
+    {
+      "x": 0.35,
+      "y": 0.13,
+      "in": 0.48,
+      "out": -0.48,
+      "mode": "Mirrored"
+    },
+    {
+      "x": 0.5,
+      "y": 0.075,
+      "in": 0.28,
+      "out": -0.28,
+      "mode": "Mirrored"
+    },
+    {
+      "x": 0.75,
+      "y": 0.025,
+      "in": 0.14,
+      "out": -0.14,
+      "mode": "Mirrored"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "in": 0.06,
+      "out": 0,
+      "mode": "Mirrored"
+    }
+  ],
+  "FalloffMode": "Curve"
+}

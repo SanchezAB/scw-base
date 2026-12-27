@@ -1,0 +1,57 @@
+{
+  "RootObject": {
+    "__guid": "9d4a43b2-cc94-d782-7121-7517312a6434",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "medium",
+    "Enabled": true,
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "NetworkMode": 2,
+    "Components": [
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "48fdb454-a366-114e-7163-7392f29d3b28",
+        "__enabled": true,
+        "MassOverride": 5
+      },
+      {
+        "__type": "CwAmmoBox",
+        "__guid": "eb3abfc4-4fdc-ceb0-5d41-75683cce8634",
+        "__enabled": true,
+        "Magazines": 50,
+        "AmmoType": ""
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "659825c1-1d90-65e9-a7eb-d47b0861443f",
+        "__version": 2,
+        "Flags": 0,
+        "Name": "mesh",
+        "Enabled": true,
+        "Position": "0,0,0",
+        "Rotation": "0,0,0,1",
+        "Scale": "1.5,1.5,1.5",
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "9647bc22-cee8-a37b-cb3c-06ff33299188",
+            "__enabled": true,
+            "Model": "models/case/case.vmdl"
+          },
+          {
+            "__type": "Sandbox.ModelCollider",
+            "__guid": "193cb961-e178-0609-10e6-80291c6a0241",
+            "__enabled": true,
+            "Model": "models/case/case.vmdl"
+          }
+        ],
+        "Children": []
+      }
+    ]
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false
+}

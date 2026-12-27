@@ -1,0 +1,10 @@
+// A scope's glass from outside: dark coated, reflective (see cw_scope_lens.shader)
+Layer0
+{
+	shader "scw/materials/lens/cw_scope_lens.shader"
+
+	Attributes
+	{
+		"cw_lens" "1"
+	}
+}

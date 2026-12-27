@@ -1,0 +1,57 @@
+{
+  "RootObject": {
+    "__guid": "6c8c58bf-26e9-b311-2f94-f7f9878a2c7c",
+    "__version": 2,
+    "Flags": 0,
+    "Name": "small_7_62x51",
+    "Enabled": true,
+    "Position": "0,0,0",
+    "Rotation": "0,0,0,1",
+    "Scale": "1,1,1",
+    "NetworkMode": 2,
+    "Components": [
+      {
+        "__type": "Sandbox.Rigidbody",
+        "__guid": "22469080-961b-8f3b-b894-ff81944e2dac",
+        "__enabled": true,
+        "MassOverride": 2
+      },
+      {
+        "__type": "CwAmmoBox",
+        "__guid": "bf93ea33-addb-2139-1b8e-cc09eaa03e6b",
+        "__enabled": true,
+        "Magazines": 5,
+        "AmmoType": "7.62x51"
+      }
+    ],
+    "Children": [
+      {
+        "__guid": "356bda37-96ec-0295-ac97-eed7c2ac80ae",
+        "__version": 2,
+        "Flags": 0,
+        "Name": "mesh",
+        "Enabled": true,
+        "Position": "0,0,0",
+        "Rotation": "0,0,0,1",
+        "Scale": "0.35,0.35,0.35",
+        "Components": [
+          {
+            "__type": "Sandbox.ModelRenderer",
+            "__guid": "aa5126fb-23e1-f4a0-a51e-1555f9ef20f4",
+            "__enabled": true,
+            "Model": "models/props/ammo_box/ammobox.vmdl"
+          },
+          {
+            "__type": "Sandbox.ModelCollider",
+            "__guid": "90b7f996-31bd-5344-2beb-78c9ee1db221",
+            "__enabled": true,
+            "Model": "models/props/ammo_box/ammobox.vmdl"
+          }
+        ],
+        "Children": []
+      }
+    ]
+  },
+  "ResourceVersion": 2,
+  "ShowInMenu": false
+}

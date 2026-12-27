@@ -1,0 +1,30 @@
+{
+  "UI": false,
+  "Volume": "0.90,1.00,0",
+  "Pitch": "0.93,1.07,1",
+  "Decibels": 85,
+  "SelectionMode": "Random",
+  "Sounds": [
+    "scw/sounds/bullet_crack_1.wav",
+    "scw/sounds/bullet_crack_2.wav",
+    "scw/sounds/bullet_crack_3.wav",
+    "scw/sounds/bullet_crack_4.wav"
+  ],
+  "Distance": 900,
+  "Falloff": [
+    {
+      "x": 0,
+      "y": 1,
+      "in": 0,
+      "out": -1.8,
+      "mode": "Mirrored"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "in": 0,
+      "out": 0,
+      "mode": "Mirrored"
+    }
+  ]
+}

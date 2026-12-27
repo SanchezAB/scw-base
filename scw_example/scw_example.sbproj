@@ -1,0 +1,26 @@
+{
+  "Title": "SCW Example",
+  "Type": "addon",
+  "Org": "local",
+  "OrgTitle": null,
+  "Ident": "scw_example",
+  "Schema": 1,
+  "IncludeSourceFiles": false,
+  "Resources": "scripts/**/*.csx",
+  "PublishUsedAssetsOnly": false,
+  "PackageReferences": [],
+  "EditorReferences": null,
+  "Mounts": null,
+  "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
+  "Metadata": {
+    "ParentPackage": "facepunch.sandbox",
+    "ProjectTemplate": {
+      "Icon": "toys",
+      "Order": 2000,
+      "Description": "Example weapon for SCW Base."
+    }
+  }
+}
