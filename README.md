@@ -27,7 +27,7 @@ Bug reports help most with the first `SCW:` line or script error from the consol
 
 ## Credits
 
-SCW Base follows the feel and many of the numbers of **Customizable Weaponry 2.0** for Garry's Mod, made by Spy, Snark and its contributors, with their permission.
+SCW Base follows the feel and many of the numbers of **Customizable Weaponry 2.0** for Garry's Mod, made by Spy, Snark and its contributors.
 
 ## Licence
 
